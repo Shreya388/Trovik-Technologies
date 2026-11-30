@@ -162,21 +162,7 @@ export default function HeroSection() {
               </Link>
             </div>
 
-            {/* Metrics Strip */}
-            <div className="mt-12 grid grid-cols-3 gap-6 border-t border-slate-200/90 pt-8 sm:max-w-lg">
-              {stats.map((stat) => (
-                <div key={stat.label}>
-                  <p
-                    className={`text-3xl font-black tracking-tight sm:text-4xl ${stat.accent}`}
-                  >
-                    {stat.value}
-                  </p>
-                  <p className="mt-1 text-xs font-medium text-slate-500 sm:text-sm">
-                    {stat.label}
-                  </p>
-                </div>
-              ))}
-            </div>
+            
           </div>
 
           {/* RIGHT COLUMN: Interactive Service Inspector Deck */}
@@ -252,59 +238,12 @@ export default function HeroSection() {
                 </div>
               </div>
 
-              {/* Bottom Trust Strip inside Card */}
-              <div className="mt-4 flex items-center justify-between rounded-2xl border border-slate-200/80 bg-slate-950 px-4 py-3 text-white">
-                <div className="flex items-center gap-2">
-                  <div className="flex text-amber-400">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} size={13} className="fill-amber-400" />
-                    ))}
-                  </div>
-                  <span className="text-xs font-bold text-white">4.98/5</span>
-                  <span className="text-xs text-slate-300">
-                    from 80+ founders
-                  </span>
-                </div>
-                <div className="hidden items-center gap-1 text-xs font-semibold text-cyan-300 sm:flex">
-                  <ShieldCheck size={14} />
-                  SLA Backed
-                </div>
-              </div>
+              
             </div>
           </div>
         </div>
 
-        {/* ================= CLIENT & VALUE STRIP ================= */}
-        <div className="mt-16 border-t border-slate-200/90 pt-10 lg:mt-24">
-          <div className="flex flex-col items-center justify-between gap-6 lg:flex-row">
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-slate-500">
-              <TrendingUp size={15} className="text-blue-600" />
-              Trusted by modern operators &amp; category leaders
-            </div>
-
-            <div className="grid w-full grid-cols-2 items-center justify-items-center gap-6 sm:grid-cols-3 lg:flex lg:w-auto lg:gap-10">
-              <span className="text-base font-black tracking-tight text-slate-500 transition hover:text-slate-950">
-                NEXUS<span className="font-light text-slate-400">LABS</span>
-              </span>
-              <span className="text-base font-bold tracking-[0.2em] text-slate-500 transition hover:text-slate-950">
-                VORTEX
-              </span>
-              <span className="text-base font-extrabold text-slate-500 transition hover:text-slate-950">
-                FinFlow<span className="text-blue-600">.io</span>
-              </span>
-              <span className="text-base font-semibold tracking-wider text-slate-500 transition hover:text-slate-950">
-                AETHERIA
-              </span>
-              <span className="text-base font-black italic text-slate-500 transition hover:text-slate-950">
-                KINETIC
-              </span>
-              <span className="inline-flex items-center gap-1 text-base font-bold text-slate-500 transition hover:text-slate-950">
-                <Zap size={14} className="text-blue-600" />
-                CloudScale
-              </span>
-            </div>
-          </div>
-        </div>
+        
       </div>
     </section>
   );

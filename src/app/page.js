@@ -12,7 +12,6 @@ export default function Home() {
     <>
       <HeroSection />
       <CoreServicesBento />
-      <FeaturedCaseStudies />
       <WhyTrovikSection />
       <HowWeWorkProcess />
       <IndustriesWeServe />

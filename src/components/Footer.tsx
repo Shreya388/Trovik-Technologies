@@ -217,18 +217,18 @@ export default function ClosingCtaAndFooter() {
                   className="flex items-center gap-2.5 transition hover:text-blue-600"
                 >
                   <Mail size={16} className="text-blue-600" />
-                  <span>hello@trovik.agency</span>
+                  <span>shreyajhauser@gmail.com</span>
                 </a>
                 <a
                   href="tel:+919876543210"
                   className="flex items-center gap-2.5 transition hover:text-blue-600"
                 >
                   <Phone size={16} className="text-blue-600" />
-                  <span>+91 98765 43210</span>
+                  <span>+91 87968 12935</span>
                 </a>
                 <div className="flex items-center gap-2.5">
                   <MapPin size={16} className="shrink-0 text-blue-600" />
-                  <span>New Delhi &amp; Bengaluru, India • Serving Worldwide</span>
+                  <span>Uttar Pradesh, India</span>
                 </div>
               </div>
             </div>
