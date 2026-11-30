@@ -1,5 +1,5 @@
 "use client";
-
+import logo from "../../public/logo.jpg";
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import {
@@ -89,15 +89,9 @@ export default function Navbar() {
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 lg:px-8">
         {/* Logo */}
         <Link href="/" className="group flex items-center gap-3">
-          <div className="relative flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 via-indigo-600 to-cyan-500 p-[1.5px] shadow-md shadow-blue-600/20">
-            <div className="flex h-full w-full items-center justify-center rounded-[10.5px] bg-slate-950 transition group-hover:bg-transparent">
-              <span className="text-xl font-black tracking-tight text-white">
-                T
-              </span>
-            </div>
-          </div>
-          <span className="text-2xl font-extrabold tracking-tight text-slate-950">
-            TROVIK<span className="text-blue-600">.</span>
+          
+          <span>
+          <img src="/logo.jpg" alt="logo" height="90px" width="90px" />
           </span>
         </Link>
 
