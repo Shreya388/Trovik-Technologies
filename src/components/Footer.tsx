@@ -302,7 +302,7 @@ export default function ClosingCtaAndFooter() {
 
           {/* ================= BOTTOM COPYRIGHT & LEGAL BAR ================= */}
           <div className="flex flex-col items-center justify-between gap-4 border-t border-slate-200/90 pt-8 text-xs text-slate-500 sm:flex-row">
-            <p>© {new Date().getFullYear()} TROVIK Digital Agency. All rights reserved.</p>
+            <p>2026 TROVIK Digital Agency. All rights reserved.</p>
 
             <div className="flex flex-wrap items-center gap-6">
               <Link href="/privacy-policy" className="hover:text-slate-900">
